@@ -1,0 +1,23 @@
+DISEÑO LÓGICO DE LA INTERFAZ DE USUARIO
+
+La interfaz se concibe como una Aplicación de Una Sola Página (SPA) limpia, accesible 
+y adaptada a dispositivos móviles. Se divide en las siguientes secciones funcionales:
+
+1. Formulario de Creación de Causas (Exclusivo para Usuarios Autenticados):
+- Un bloque sencillo con campos de texto para escribir el título, la descripción detallada 
+y un selector de categoría de la causa comunitaria.
+- Incluye un botón interactivo para "Publicar Causa" que envía una solicitud POST validando 
+previamente que los campos requeridos no estén vacíos.
+
+2. Panel de Visualización (Público):
+- Un feed dinámico que lista las causas creadas de manera cronológica en tarjetas (Cards).
+- Cada tarjeta muestra el título, descripción de la causa, fecha de inicio y una etiqueta 
+visual que denota su estado actual ("Activa" o "En proceso").
+
+3. Sección de Apoyos y Validación:
+- Dentro de cada tarjeta de causa, se ubica un botón de acción destacado con el icono de un 
+"Pulgar arriba" o "Corazón" para manifestar el apoyo digital.
+- Al lado del botón, se incluye un contador en tiempo real que recupera y muestra la cantidad 
+total de apoyos numéricos recibidos desde la base de datos.
+- Por motivos éticos y de seguridad, el diseño oculta por completo cualquier nombre, correo o 
+dato privado de las personas que dieron clic en el botón de apoyo.

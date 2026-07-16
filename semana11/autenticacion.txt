@@ -1,0 +1,10 @@
+El proceso de login es el mecanismo de autenticación que valida la identidad del usuario 
+a través de sus credenciales. Esto permite al servidor verificar de manera certera quién 
+está interactuando con el sistema antes de otorgarle permisos. Las rutas de administración 
+y base de datos deben estar estrictamente protegidas bajo sesiones o tokens criptográficos.
+De esta manera, evitamos que usuarios no autorizados alteren registros comunitarios, aprueben 
+causas falsas o borren reportes. La restricción de acceso resguarda la integridad de toda la 
+plataforma frente a inyecciones de datos o manipulaciones maliciosas. Bajo esta lógica, el 
+servidor tiene la obligación ética de denegar cualquier petición no autenticada en endpoints 
+sensibles. Como regla de oro, nunca se deben exponer de manera pública contraseñas, documentos 
+de identidad, teléfonos, claves de API o tokens.

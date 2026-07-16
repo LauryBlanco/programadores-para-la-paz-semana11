@@ -1,0 +1,25 @@
+DISEÑO DE MODELO DE DATOS COMUNITARIO (E-R)
+
+Entidad 1: Causa
+Campos principales:
+- id (Entero, Clave Primaria, Autoincremental): Identificador único de cada iniciativa.
+- titulo (Texto, Obligatorio): Nombre descriptivo o lema de la causa.
+- descripcion (Texto, Obligatorio): Detalle del objetivo y alcance del proyecto.
+- fecha_creacion (Fecha/Hora): Momento exacto en que se registró la causa.
+- estado (Texto): Estado actual de la causa (ej. "Activa", "En proceso", "Completada").
+
+Propósito:
+Almacenar de forma organizada las causas o necesidades comunitarias propuestas que serán visibles 
+públicamente en la plataforma para captar la atención de los ciudadanos.
+
+
+Entidad 2: Apoyo
+Campos principales:
+- id (Entero, Clave Primaria, Autoincremental): Identificador único del registro de apoyo.
+- causa_id (Entero, Clave Foránea): Vincula este apoyo con un registro específico de la entidad "Causa".
+- usuario_hash (Texto): Identificador anónimo del usuario que apoya (evitando guardar datos sensibles).
+- fecha_apoyo (Fecha/Hora): Registro de cuándo se realizó la acción de apoyo.
+
+Propósito:
+Registrar y cuantificar los apoyos digitales que recibe cada causa por parte de los miembros registrados 
+del colectivo, facilitando la trazabilidad de la participación sin comprometer la privacidad.
